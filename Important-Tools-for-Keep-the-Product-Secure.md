@@ -4,11 +4,19 @@ There are many commercial and free products to assist you with this. They work o
 
 Some free tools that are worth looking at:
 
+### Online Tools
+
 * [Netsparker](https://www.netsparker.com) (Free community edition and trial version available). Good for testing SQL injection and XSS
 
 * [Securityheaders.io](https://securityheaders.com) (free online check). A tool to quickly report which security headers mentioned above (such as CSP and HSTS) a domain has enabled and correctly configured.
 
 * [Xenotix XSS Exploit Framework](https://xenotix.in) A tool from OWASP (Open Web Application Security Project) that includes a huge selection of XSS attack examples, which you can run to quickly confirm whether your site's inputs are vulnerable in Chrome, Firefox and IE.
+
+### Application Tools
+
+* [Burpsuite](https://portswigger.net/burp) - Coverage of over 100 generic vulnerabilities, such as SQL injection and cross-site scripting (XSS), with great performance against all vulnerabilities in the OWASP top 10
+
+* [OWASP Zed Attack Proxy Project](https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project) - The OWASP Zed Attack Proxy (ZAP) is one of the world’s most popular free security tools and is actively maintained by hundreds of international volunteers*. It can help you automatically find security vulnerabilities in your web applications while you are developing and testing your applications. Its also a great tool for experienced pentesters to use for manual security testing
 
 The results from automated tests can be daunting, as they present a wealth of potential issues. The important thing is to focus on the critical issues first. Each issue reported normally comes with a good explanation of the potential vulnerability. You will probably find that some of the medium/low issues aren't a concern for your site.
 
